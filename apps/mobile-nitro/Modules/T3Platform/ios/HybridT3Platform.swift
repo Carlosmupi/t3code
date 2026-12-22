@@ -255,7 +255,7 @@ final class HybridT3Platform: HybridT3PlatformSpec {
     }
   }
 
-  func readPlayStoreUpdate() throws -> any Promise<PlayStoreUpdate?> {
+  func readPlayStoreUpdate() throws -> any Promise<Double?> {
     return .async { nil }
   }
 
