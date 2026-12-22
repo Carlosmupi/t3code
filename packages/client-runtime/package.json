@@ -260,6 +260,10 @@
       "types": "./src/hostStorage.ts",
       "default": "./src/hostStorage.ts"
     },
+    "./app-store": {
+      "types": "./src/appStore.ts",
+      "default": "./src/appStore.ts"
+    },
     "./github-star-prompt": {
       "types": "./src/githubStarPrompt.ts",
       "default": "./src/githubStarPrompt.ts"
